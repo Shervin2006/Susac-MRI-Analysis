@@ -1,0 +1,15 @@
+id,visit,change,uncertain
+A,1,stable,0
+A,2,worse,0
+B,1,unknown,0
+B,2,stable,0
+C,1,worse,1
+D,1,improved,1
+E,1,worse,0
+F,1,worse,0
+G,1,unknown,1
+H,1,worse,0
+I,1,stable,0
+J,1,worse,0
+K,1,worse,0
+L,1,improved,0
