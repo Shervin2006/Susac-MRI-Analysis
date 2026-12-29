@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 276">
+<rect width="780" height="276" rx="14" fill="#f3f6fa"/>
+<g font-family="Arial,sans-serif" fill="#18344b">
+<text x="28" y="39" font-size="22" font-weight="bold">Two MRI criteria, the same 60 fictional scans</text>
+<text x="28" y="68" font-size="16">20 simulated cases and 40 comparators</text>
+<g font-size="16"><text x="28" y="115">Sensitivity</text><text x="28" y="202">Specificity</text>
+<path d="M150 109h480 M150 196h480" stroke="#dbe3ed" stroke-width="32"/>
+<path d="M150 99h432 M150 186h192" stroke="#12695f" stroke-width="14"/>
+<path d="M150 119h360 M150 206h432" stroke="#734697" stroke-width="14"/>
+<text x="590" y="104">90%</text><text x="518" y="125">75%</text><text x="350" y="191">40%</text><text x="590" y="212">90%</text>
+<rect x="150" y="243" width="14" height="14" fill="#12695f"/><text x="172" y="256">Any callosal lesion</text>
+<rect x="370" y="243" width="14" height="14" fill="#734697"/><text x="392" y="256">Central lesion</text></g></g></svg>
